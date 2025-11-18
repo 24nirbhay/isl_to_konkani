@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# TensorFlow
+*.pb
+*.pbtxt
+checkpoint
+*.ckpt*
+events.out.tfevents.*
+
+# Models (uncomment if you don't want to track models)
+# isl_to_english/models/
+# english_to_konkani/models/
+
+# Data
+*.csv
+*.json
+*.txt
+!requirements.txt
+!konkani_pairs.txt
+
+# Logs
+*.log
+logs/
+
+# Output files
+isl_to_english.txt
+english_to_konkani.txt
+isl_to_konkani_output.txt
+example_input.txt
+example_output.txt
+input.txt
+output.txt
+translation_log.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Media files (uncomment if you don't want to track them)
+# *.jpg
+# *.jpeg
+# *.png
+# *.mp4
+# *.avi
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Documentation builds
+docs/_build/
+site/
